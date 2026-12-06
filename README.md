@@ -43,3 +43,14 @@ This submission presents a Figma-based prototype. The displayed household inform
 
 ## Disclaimer
 HomePilot is a prototype concept. Sample figures and insights are illustrative and do not represent verified live household data.
+## Demo Video
+
+Watch the HomePilot AI Assistant prototype demonstration:
+
+[Click here to watch the demo](https://youtu.be/3_yu3zBhW3g)
+
+## Prototype Link
+
+Explore the interactive Figma prototype to understand the user interface and key features of HomePilot AI Assistant.
+
+[Open the Figma Prototype](https://www.figma.com/make/lRwMMNoU7I7M91cqvVWzxA/HomePilot-AI-Assistant?fullscreen=1&t=ROMT2whwp5DCPyBp-1&code-node-id=0-6)
